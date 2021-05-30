@@ -9,8 +9,10 @@ This is a feature that YouTube also uses, but YouTube gives it a unique value pe
 ## What should my nonce tag be?
 Your nonce tag should be a variable like YouTube's, not a static like ours. This helps your site manage traffic and many other things; in other words, it's extremely convenient to have it set up as a variable that's different for everyone.
 
-The nonce tag is typically a value of 22 digits, set up as follows:
+The nonce is typically a value of 22 digits, set up as follows:
 - 16 letters
 - 1 symbol
 - 3 letters
 - 1 number & one letter
+
+It's value is irrelevant, as long as it's the same for every nonce tag on the entire site.
