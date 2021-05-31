@@ -1,1 +1,1 @@
-Made & Maintained by [redir110](https://github.com/redir110).
+Made & Maintained by [redir110](https://github.com/redir110) & [ByeMC](https://github.com/ByeMC).
