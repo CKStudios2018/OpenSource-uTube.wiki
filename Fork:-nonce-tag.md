@@ -15,4 +15,4 @@ The nonce is typically a value of 22 digits, set up as follows:
 - 3 letters
 - 1 number & one letter
 
-It's value is irrelevant, as long as it's the same for every nonce tag on the entire site.
+The value of nonce is irrelevant, as long as it's the same for every nonce tag on the entire site.
